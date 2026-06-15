@@ -1,4 +1,6 @@
-﻿namespace Assignment_OOP_4
+﻿using static System.Runtime.InteropServices.JavaScript.JSType;
+
+namespace Assignment_OOP_4
 {
     internal class Program
     {
@@ -23,6 +25,20 @@
 
             // method overriding is Derived class overrides a virtual method from the base class using the override keyword. 
 
+
+
+            #endregion
+
+            #region Question03 Part01
+
+            // virtual (Used in the Base Class)
+            // Meaning: Declares that a method has a default implementation but can be overridden  in any derived class
+
+            // override (Used in the Derived Class)
+            // Meaning: Explicitly extends or modifies the implementation of an inherited virtua method
+
+            // new (Used for Method Hiding)
+            // Meaning: It is not used for overriding.Instead, it hides the base class method and breaks polymorphism.The method call will be resolved based on the Reference Type(Static Binding).
 
 
             #endregion
