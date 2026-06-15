@@ -17,7 +17,15 @@
 
             #endregion
 
+            #region Question02 Part01
 
+            // method overloading is same method name, different parameter lists within the same class. Resolved at compile time.
+
+            // method overriding is Derived class overrides a virtual method from the base class using the override keyword. 
+
+
+
+            #endregion
 
         }
     }
